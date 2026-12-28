@@ -39,17 +39,10 @@ It can also sort by month and list files that are exact copies of each other.
 
 ## Install
 
-**Claude Code, as a plugin:**
+**Claude Code:** run this, then start a new session.
 
 ```
-/plugin marketplace add one-zzzz/claude-skills
-/plugin install tidy-folder@one-zzzz-skills
-```
-
-**Claude Code, by hand:**
-
-```
-git clone https://github.com/one-zzzz/tidy-folder ~/.claude/skills/tidy-folder
+git clone https://github.com/one-zzzz/tidy-folder "$HOME/.claude/skills/tidy-folder"
 ```
 
 **Claude app:** download this repository as a zip and upload it where you manage your skills.
