@@ -45,9 +45,16 @@ It can also sort by month and list files that are exact copies of each other.
 git clone https://github.com/one-zzzz/tidy-folder "$HOME/.claude/skills/tidy-folder"
 ```
 
-**Claude app:** download this repository as a zip and upload it where you manage your skills.
+**Claude app:** download [tidy-folder.zip](https://github.com/one-zzzz/tidy-folder/releases/latest/download/tidy-folder.zip) and upload it where you manage your skills.
 
 It needs Python 3.10 or newer, and no other packages.
+
+## More skills
+
+- [repo-privacy-check](https://github.com/one-zzzz/repo-privacy-check): find leaked keys and emails in a git repository
+- [subtitle-fix](https://github.com/one-zzzz/subtitle-fix): fix late, drifting or broken .srt subtitles
+- [pixel-avatar](https://github.com/one-zzzz/pixel-avatar): draw pixel-art profile pictures
+- [find-an-issue](https://github.com/one-zzzz/find-an-issue): find open source issues nobody has taken
 
 ## Tests
 
